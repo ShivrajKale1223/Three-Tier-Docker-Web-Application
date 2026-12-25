@@ -312,26 +312,6 @@ The current setup is suitable for a Docker architecture demonstration, but it ne
 - [ ] Add automated application testing
 - [ ] Add CI/CD with GitHub Actions or Jenkins
 
-## 🚀 Push to GitHub
-
-Run these commands from the project directory:
-
-```bash
-git init
-git add .
-git commit -m "Add three-tier Docker signup application"
-git branch -M main
-git remote add origin <your-github-repository-url>
-git push -u origin main
-```
-
-To update an existing GitHub repository:
-
-```bash
-git add .
-git commit -m "Update project documentation"
-git push origin main
-```
 
 ## 👤 Author
 
